@@ -106,7 +106,7 @@ journal = {Advanced Functional Materials},
 volume = {n/a},
 number = {n/a},
 pages = {e80156},
-doi = {https://doi-org.libproxy1.nus.edu.sg/10.1002/adfm.80156}
+doi = {https://doi.org/10.1002/adfm.80156}
 }
 ```
 
